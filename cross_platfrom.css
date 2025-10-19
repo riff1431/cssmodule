@@ -1,0 +1,31 @@
+/* screen size only 859px */
+@media only screen and (max-width: 859px) {
+  .hero .hero-img{
+        display: none !important;
+    }
+    .section .card{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* screen size only 750px */
+@media only screen and (max-width: 750px) {
+  .hero .hero-img{
+        display: none !important;
+    }
+}
+
+/* screen size only 645px */
+@media only screen and (max-width: 645px) {
+  
+    .section .card{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .pricing .card-content{
+        padding: 0px 100px;
+        text-align: left;
+    }
+}
